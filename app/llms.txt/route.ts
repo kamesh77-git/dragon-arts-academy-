@@ -41,6 +41,7 @@ export async function GET() {
     "## Optional",
     "",
     `- [Full content for LLMs](${SITE_URL}/llms-full.txt): every course page and blog post as plain markdown`,
+    `- [AI usage policy](${SITE_URL}/ai.txt): text may be quoted and cited with a link; photos are not for AI training`,
   ];
 
   return new Response(lines.join("\n") + "\n", {
