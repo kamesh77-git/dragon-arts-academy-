@@ -6,6 +6,8 @@ const nextConfig: NextConfig = {
     // hand-written CSS and the admin's Tailwind never load together; a
     // global 404 is needed because there's no single root layout.
     globalNotFound: true,
+    // Keep Next.js on security patches via `next upgrade --agent=security`.
+    agentUpgrade: "security",
   },
   images: {
     formats: ["image/avif", "image/webp"],
