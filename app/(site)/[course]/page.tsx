@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import AdmissionsSection from "@/components/site/AdmissionsSection";
+import CourseHeroArt from "@/components/site/CourseHeroArt";
 import { GoogleRatingBadge } from "@/components/site/GoogleReviews";
 import JsonLd from "@/components/site/JsonLd";
 import Toc from "@/components/site/Toc";
@@ -86,7 +87,8 @@ export default async function CoursePage({ params }: PageProps<"/[course]">) {
     <main className="course-page">
       <section className="course-hero">
         <div className="hero__bg" />
-        <div className="container course-hero__inner">
+        <div className="container course-hero__grid">
+        <div className="course-hero__inner">
           <nav aria-label="Breadcrumb" className="breadcrumb">
             <ol>
               <li><Link href="/">Home</Link></li>
@@ -106,6 +108,8 @@ export default async function CoursePage({ params }: PageProps<"/[course]">) {
             <Link href="#admissions" className="btn btn--primary">Book Your Seat</Link>
             <a href={WHATSAPP_ENQUIRY} className="btn btn--whatsapp" target="_blank" rel="noopener">WhatsApp Us</a>
           </div>
+        </div>
+        <CourseHeroArt slug={course.slug} name={course.name} />
         </div>
       </section>
 
